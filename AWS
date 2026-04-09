@@ -2,3 +2,10 @@
 This is pay as you go price model
 Thank you
 Welecome to Git hub
+def fib(n):
+>>>     a, b = 0, 1
+>>>     while a < n:
+>>>         print(a, end=' ')
+>>>         a, b = b, a+b
+>>>     print()
+>>> fib(1000)
