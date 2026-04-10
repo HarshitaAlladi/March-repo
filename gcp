@@ -1,3 +1,6 @@
 Welcome to google cloud
 Thankyou
 
+a=5
+b=8
+print(a+b)
